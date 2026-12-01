@@ -1,0 +1,17 @@
+Project Name: The visualization uses Python
+
+Author: Mohamed BEN ALI
+
+Institution: Cité des Métiers et des Compétences (CMC) Rabat-Salé-Kénitra(RSK)
+
+Field of Study (Filière): Digital & Artificial Intelligence (Digital et Intelligence Artificielle)
+
+Specialty (Spécialité): Artificial Intelligence & Data Analytics (Technicien Spécialisé - 2nd Year)
+
+Project Creation Date: December(12) 01, 2026, 8:00
+
+Publication Date: December(12) 01, 2026, 21:37
+
+Environment / Tools: Python 3.14, Vs code, Matplotlib, Seaborn
+
+Professor: El-Arbi
