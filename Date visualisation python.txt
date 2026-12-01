@@ -12,6 +12,6 @@ Project Creation Date: December(12) 01, 2026, 8:00
 
 Publication Date: December(12) 01, 2026, 21:37
 
-Environment / Tools: Python 3.14, Vs code, Matplotlib, Seaborn
+Environment / Tools: Python 3.14, Visual Studio Code, Matplotlib, Seaborn
 
-Professor: El-Arbi
+Professor: El-Arbi 
